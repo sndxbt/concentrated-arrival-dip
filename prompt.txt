@@ -1,0 +1,7 @@
+Build a pump.fun replay trading bot with a distinct angle from the
+flooded momentum and breadth families. My approach: record launches
+that gather real reserve fast in few trades before the creator sells,
+buy their first dip while the reserve holds and fresh buyers return,
+size by arrival strength, harvest quickly, and keep guardrails in
+mind. Iterate with the kit's local grading until the dev result is
+positive, then bundle, check, gate, and submit.
